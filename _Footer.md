@@ -1,0 +1,1 @@
+_How to use this package?_ --> [User Guide](https://github.com/cyrildewit/laravel-page-view-counter/wiki) • _Want to know more about the development?_ --> [Contributors Guide](https://github.com/cyrildewit/laravel-page-view-counter/wiki/Contributors-Guide)
